@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
+  <rect width="500" height="400" rx="28" fill="#2BB59A"/>
+  <clipPath id="c"><rect width="500" height="400" rx="28"/></clipPath>
+
+  <text x="34" y="86" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="52" fill="#06302A">FRACERSTORE</text>
+  <text x="36" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="31" fill="#06302A">Real-estate listing</text>
+  <text x="36" y="195" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="31" fill="#06302A">platform for properties</text>
+  <text x="36" y="238" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="31" fill="#06302A">in Nigeria, with</text>
+  <text x="36" y="281" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="31" fill="#06302A">advanced search and</text>
+  <text x="36" y="324" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="31" fill="#06302A">filters.</text>
+</svg>
