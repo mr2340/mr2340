@@ -1,120 +1,53 @@
 # Hi, I'm Awolola Victor 👋
 
-### Software Engineer • Technical Instructor • Founder of GHDcodes
+### Full-stack developer · Applied AI · Technical instructor · Ile-Ife, Nigeria
 
-I build practical web applications and digital systems focused on education, healthcare, and mission-driven organizations.
-
-My engineering background is centered around:
-- Full-Stack Web Development
-- Backend Logic & Database Systems
-- PHP & JavaScript Ecosystems
-- API Development
-- UI Engineering
-- Technical Education & Community Building
-
-I enjoy building systems that solve real-world problems while helping upcoming developers grow through project-based learning.
+I build practical web systems for education, healthcare and mission-driven organisations, and I teach upcoming developers through project-based learning. Lately I've focused on AI features I can **measure**, not just demo.
 
 ---
 
-## 🚀 Current Focus
+## 📌 Featured work
 
-- Improving modern full-stack engineering skills
-- Building scalable backend systems with Node.js & PHP
-- Learning deeper React architecture patterns
-- Exploring AI-powered developer workflows
-- Creating production-ready digital platforms
+### 🧠 [ExamOS](https://github.com/mr2340/examos): grounded AI study pipeline (GHD Learn)
+Turns a student's own handouts into knowledge maps, quizzes and study plans that stay faithful to the material.
+Chunking → embeddings → Pinecone (per-workspace filtering) with a database fallback → Gemini, with key rotation, exponential backoff and BullMQ job retries.
+`Node.js` `Express 5` `Prisma/MySQL` `Redis/BullMQ` `Pinecone` `Gemini` `React`
 
----
+### 🌍 [TNG Impact](https://tngimpact.org/): nonprofit platform (live)
+I build and maintain the full platform for a Nigerian youth-development nonprofit, as its only developer: programme registration, Paystack donations, a newsletter, a staff admin panel with an LLM assistant, a security layer, and GitHub Actions deployment.
+`PHP` `MySQL` `JavaScript` `GitHub Actions`
 
-# 🛠 Tech Stack
+### 📏 [TNGI Reliability Lab](https://github.com/mr2340/tngi-reliability-lab): evaluating my own AI
+An offline benchmark that showed the chatbot I had built could answer only 9 of 24 typical visitor questions, and that BM25 beat my keyword retrieval (96% vs 75% hit@3).
+`Node.js` `evaluation` `retrieval`
 
-## Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+### 🩺 DosePal: [dosepal.com.ng](https://dosepal.com.ng)
+A health-tech medication-adherence platform that helps clinics monitor patient medication schedules and automate reminders.
 
----
-
-## Backend & APIs
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+### 🎓 QTrack Platinum
+QR-powered attendance verification that reduces attendance fraud and automates reporting for schools.
 
 ---
 
-## Database & Deployment
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
+## 🛠 Stack
+
+**Back end:** Node.js, Express, PHP, REST APIs, Prisma, MySQL, MongoDB, Redis/BullMQ, Socket.IO
+**Front end:** React, Vite, React Native/Expo, Bootstrap
+**AI:** Gemini, OpenAI-compatible APIs, OpenRouter, embeddings, Pinecone, function calling, retrieval evaluation
+**Delivery and design:** Git, GitHub Actions, Apache/cPanel, Playwright · Figma, Photoshop, UI/UX
 
 ---
 
-# 📌 Featured Projects
+## 📈 GitHub stats
 
-## 🩺 DosePal 
-A health-tech medication adherence platform designed to help clinics monitor patient medication schedules and automate reminder systems.
-
-### Core Features
-- Admin dashboard
-- Patient tracking
-- Automated medication reminders
-- Secure authentication system
-
-## 🌐 Live Demo
-🔗 https://dosepal.com.ng
-
-## 🎓 QTrack Platinum
-QR-powered attendance verification system built to reduce attendance fraud and automate reporting workflows in educational institutions.
-
-### Core Features
-- QR attendance verification
-- Real-time scan validation
-- Automated reports
-- Admin management dashboard
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mr2340&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mr2340&layout=compact&theme=tokyonight)
 
 ---
 
-## 🌍 TNG Impact Platform
-Production-ready NGO platform supporting digital outreach, initiative management, and media systems.
+## 🌐 Connect
 
-## 🌐 Live Demo
-
-🔗 https://tngimpact.org/
-
-### Responsibilities
-- Backend development
-- Database management
-- Deployment & hosting
-- Platform maintenance
-- Performance optimization
-
----
-
-# 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ghdcodes&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ghdcodes&layout=compact&theme=tokyonight)
-
----
-
-# 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ghdcodes&theme=tokyonight)
-
----
-
-# 🌐 Connect With Me
-
-- Portfolio: https://ghdcodes.com.ng
-- LinkedIn: https://linkedin.com/in/ghdcodes
+- LinkedIn: [victor-awolola](https://www.linkedin.com/in/victor-awolola-46b323402)
 - Email: victorawolola307@gmail.com
 
----
-
-> “Building practical systems that create real-world impact through technology and education.”
+> "Building practical systems that create real-world impact through technology and education."
