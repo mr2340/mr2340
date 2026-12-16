@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
   <rect width="500" height="400" rx="28" fill="#2BB59A"/>
   <clipPath id="c"><rect width="500" height="400" rx="28"/></clipPath>
-  <g clip-path="url(#c)" opacity="0.95"><polygon points="290,300 375,225 460,300" fill="#06302A"/><rect x="305" y="300" width="140" height="80" fill="#E6FFF8"/><rect x="360" y="325" width="30" height="55" fill="#06302A"/></g>
+
   <text x="34" y="86" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="52" fill="#06302A">FRACERSTORE</text>
-  <text x="36" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#06302A" opacity="0.92">Real-estate listing platform for</text>
-  <text x="36" y="146" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#06302A" opacity="0.92">properties in Nigeria, with advanced</text>
-  <text x="36" y="170" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#06302A" opacity="0.92">search and filters.</text>
-  <rect x="34" y="350" width="213" height="30" rx="15" fill="#06302A" opacity="0.14"/>
-  <text x="46" y="370" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="1" fill="#06302A">PHP · NODE.JS · MYSQL</text>
+  <text x="36" y="144" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#06302A">Real-estate listing platform</text>
+  <text x="36" y="180" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#06302A">for properties in Nigeria,</text>
+  <text x="36" y="216" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#06302A">with advanced search and</text>
+  <text x="36" y="252" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#06302A">filters.</text>
+  <rect x="34" y="334" width="267" height="40" rx="20" fill="#06302A" opacity="0.16"/>
+  <text x="50" y="360" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="1" fill="#06302A">PHP · NODE.JS · MYSQL</text>
 </svg>

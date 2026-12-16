@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
   <rect width="500" height="400" rx="28" fill="#B98AF5"/>
   <clipPath id="c"><rect width="500" height="400" rx="28"/></clipPath>
-  <g clip-path="url(#c)" opacity="0.95"><rect x="300" y="230" width="150" height="150" rx="14" fill="#2B1452"/><rect x="322" y="258" width="104" height="12" rx="6" fill="#F2EAFE"/><rect x="322" y="284" width="80" height="12" rx="6" fill="#F2EAFE"/><rect x="322" y="310" width="94" height="12" rx="6" fill="#F2EAFE"/></g>
+
   <text x="34" y="86" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="52" fill="#2B1452">EXAMOS</text>
-  <text x="36" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#2B1452" opacity="0.92">AI study tool: turns a student’s own</text>
-  <text x="36" y="146" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#2B1452" opacity="0.92">notes into quizzes, a knowledge map</text>
-  <text x="36" y="170" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#2B1452" opacity="0.92">and a study plan.</text>
-  <rect x="34" y="350" width="266" height="30" rx="15" fill="#2B1452" opacity="0.14"/>
-  <text x="46" y="370" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="1" fill="#2B1452">NODE.JS · PINECONE · GEMINI</text>
+  <text x="36" y="144" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#2B1452">AI study tool: turns a</text>
+  <text x="36" y="180" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#2B1452">student’s own notes into</text>
+  <text x="36" y="216" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#2B1452">quizzes, a knowledge map and a</text>
+  <text x="36" y="252" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="25" fill="#2B1452">study plan.</text>
+  <rect x="34" y="334" width="334" height="40" rx="20" fill="#2B1452" opacity="0.16"/>
+  <text x="50" y="360" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="1" fill="#2B1452">NODE.JS · PINECONE · GEMINI</text>
 </svg>

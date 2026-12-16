@@ -48,7 +48,7 @@ flowchart LR
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,php,mysql,mongodb,redis,prisma,git,githubactions,figma,ps,ae&perline=15" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,php,mysql,mongodb,redis,prisma,git,githubactions,figma,ps,ae&perline=8" width="100%" alt="Skills"/>
 
 **AI:** Gemini · OpenAI-compatible APIs · OpenRouter · embeddings · Pinecone · function calling · retrieval evaluation
 
