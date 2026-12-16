@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <clipPath id="h"><rect width="1200" height="300" rx="28"/></clipPath><rect width="1200" height="300" rx="28" fill="#14102A"/><g clip-path="url(#h)">
+  <circle cx="1060" cy="70" r="120" fill="#7C3AED"/>
+  <circle cx="960" cy="250" r="70" fill="#2EF2B5"/>
+  <rect x="1030" y="170" width="120" height="120" rx="18" fill="#F5B83D"/></g>
+  <text x="64" y="118" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="72" fill="#FFFFFF">AWOLOLA VICTOR</text>
+  <text x="66" y="168" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="26" fill="#2EF2B5">Full-stack developer · Applied AI · Technical instructor</text>
+  <text x="66" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#C9C3E6">Node.js · PHP · React — building production systems for</text>
+  <text x="66" y="244" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#C9C3E6">nonprofits, schools and small businesses in Nigeria.</text>
+</svg>

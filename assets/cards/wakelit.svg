@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
+  <rect width="500" height="400" rx="28" fill="#3B3FD8"/>
+  <clipPath id="c"><rect width="500" height="400" rx="28"/></clipPath>
+  <g clip-path="url(#c)" opacity="0.95"><circle cx="375" cy="305" r="78" fill="#FFFFFF"/><polygon points="352,265 352,345 420,305" fill="#3B3FD8"/></g>
+  <text x="34" y="76" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="42" fill="#FFFFFF">WAKELIT STUDIO</text>
+  <text x="36" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#FFFFFF" opacity="0.92">Local engine automating AI video</text>
+  <text x="36" y="136" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#FFFFFF" opacity="0.92">production: story breakdown, prompts,</text>
+  <text x="36" y="160" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#FFFFFF" opacity="0.92">generation, FFmpeg edit.</text>
+  <rect x="34" y="350" width="284" height="30" rx="15" fill="#FFFFFF" opacity="0.14"/>
+  <text x="46" y="370" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="1" fill="#FFFFFF">NODE.JS · PLAYWRIGHT · FFMPEG</text>
+</svg>

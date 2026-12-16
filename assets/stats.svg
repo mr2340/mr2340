@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2A0A6B"/><stop offset="1" stop-color="#6D0FE0"/></linearGradient></defs>
+  <rect width="1200" height="210" rx="28" fill="url(#g)"/>
+  <text x="150" y="112" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="68" fill="#FFFFFF">400+</text>
+  <text x="150" y="152" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#E9E4FF">Commits on a live platform</text>
+  <text x="450" y="112" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="68" fill="#2EF2B5">63</text>
+  <text x="450" y="152" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#E9E4FF">Data models in ExamOS</text>
+  <text x="750" y="112" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="68" fill="#FFFFFF">24</text>
+  <text x="750" y="152" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#E9E4FF">Benchmark questions</text>
+  <text x="1050" y="112" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="68" fill="#2EF2B5">2024</text>
+  <text x="1050" y="152" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#E9E4FF">Sole developer since</text>
+</svg>
